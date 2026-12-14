@@ -1,0 +1,227 @@
+
+<!-- =====================================
+     COMPANY SEARCH AND FILTER SECTION
+===================================== -->
+
+<section class="companies-section">
+
+    <h2>Explore Companies</h2>
+
+    <p class="section-description">
+        Explore companies, industries and available job roles.
+    </p>
+
+    <!-- Search and filter -->
+
+    <div class="company-filters">
+
+        <input
+            type="text"
+            id="companySearch"
+            placeholder="Search company, role or skill..."
+            aria-label="Search companies"
+        >
+
+        <select
+            id="industryFilter"
+            aria-label="Filter by industry"
+        >
+            <option value="">All Industries</option>
+        </select>
+
+    </div>
+
+    <!-- Company count -->
+
+    <p id="companyCount" class="company-count">
+        Loading companies...
+    </p>
+
+    <!-- Dynamic company cards -->
+
+    <div
+        class="company-grid"
+        id="companyContainer">
+    </div>
+
+    <!-- No results message -->
+
+    <p id="noCompanies" class="no-companies" style="display:none;">
+        No matching companies found. Try another search.
+    </p>
+
+</section>
+
+
+<!-- =====================================
+     COMPANY SECTION STYLING
+===================================== -->
+
+<style>
+
+    .companies-section {
+        margin: 35px 0;
+    }
+
+    .companies-section h2 {
+        color: #142b4a;
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+
+    .section-description {
+        color: #596779;
+        line-height: 1.6;
+    }
+
+
+    /* Search and filter */
+
+    .company-filters {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin: 22px 0;
+    }
+
+    .company-filters input,
+    .company-filters select {
+        padding: 12px 15px;
+        border: 1px solid #ccd5df;
+        border-radius: 7px;
+        font-size: 15px;
+        background: white;
+        outline: none;
+    }
+
+    .company-filters input {
+        flex: 1;
+        min-width: 220px;
+    }
+
+    .company-filters input:focus,
+    .company-filters select:focus {
+        border-color: #1769aa;
+    }
+
+    .company-filters select {
+        min-width: 190px;
+        cursor: pointer;
+    }
+
+
+    /* Company count */
+
+    .company-count {
+        color: #596779;
+        font-size: 14px;
+        margin-bottom: 15px;
+    }
+
+
+    /* Company cards layout */
+
+    .company-grid {
+        display: grid;
+        grid-template-columns:
+            repeat(auto-fit, minmax(250px, 1fr));
+        gap: 22px;
+        margin-top: 20px;
+    }
+
+
+    /* Individual company card */
+
+    .company-card {
+        background: white;
+        padding: 23px;
+        border-radius: 10px;
+        border: 1px solid #e4eaf0;
+        box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .company-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+    }
+
+    .company-card h3 {
+        color: #142b4a;
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .company-card p {
+        color: #596779;
+        line-height: 1.6;
+        margin-bottom: 12px;
+        font-size: 14px;
+    }
+
+    .company-industry {
+        color: #1769aa !important;
+        font-weight: bold;
+    }
+
+    .company-card h4 {
+        margin: 14px 0 7px;
+        color: #142b4a;
+        font-size: 15px;
+    }
+
+
+    /* View details button */
+
+    .view-details {
+        display: inline-block;
+        background: #142b4a;
+        color: white;
+        text-decoration: none;
+        padding: 11px 17px;
+        border-radius: 6px;
+        margin-top: 12px;
+        font-size: 14px;
+        transition: background 0.2s;
+    }
+
+    .view-details:hover {
+        background: #24517f;
+    }
+
+
+    /* No results */
+
+    .no-companies {
+        text-align: center;
+        color: #777;
+        padding: 25px;
+    }
+
+
+    /* Mobile responsiveness */
+
+    @media (max-width: 600px) {
+
+        .company-filters {
+            flex-direction: column;
+        }
+
+        .company-filters input,
+        .company-filters select {
+            width: 100%;
+        }
+
+        .company-grid {
+            grid-template-columns: 1fr;
+        }
+
+    }
+
+</style>
+
+<script src="js/app.js"></script>
+<script src="js/companies.js"></script>
+
+</body>
+</html>

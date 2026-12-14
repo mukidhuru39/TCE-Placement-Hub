@@ -1,0 +1,83 @@
+
+[
+    {
+        "id": 1,
+        "name": "Sample Alumni 1",
+        "year": 2023,
+        "department": "ECE",
+        "company": "Bosch",
+        "role": "Embedded Systems Engineer",
+        "skills": [
+            "Embedded C",
+            "STM32",
+            "RTOS",
+            "Microcontrollers"
+        ],
+        "experience": "Sample experience: Working on embedded software development and real-time systems.",
+        "linkedin": ""
+    },
+    {
+        "id": 2,
+        "name": "Sample Alumni 2",
+        "year": 2024,
+        "department": "CSE",
+        "company": "TCS",
+        "role": "Systems Engineer",
+        "skills": [
+            "C Programming",
+            "Python",
+            "SQL",
+            "Problem Solving"
+        ],
+        "experience": "Sample experience: Working on software applications and system development.",
+        "linkedin": ""
+    },
+    {
+        "id": 3,
+        "name": "Sample Alumni 3",
+        "year": 2023,
+        "department": "EEE",
+        "company": "Zoho",
+        "role": "Software Developer",
+        "skills": [
+            "Java",
+            "Data Structures",
+            "JavaScript",
+            "SQL"
+        ],
+        "experience": "Sample experience: Developing software products and web applications.",
+        "linkedin": ""
+    },
+    {
+        "id": 4,
+        "name": "Sample Alumni 4",
+        "year": 2022,
+        "department": "EEE",
+        "company": "Accenture",
+        "role": "Application Developer",
+        "skills": [
+            "Python",
+            "SQL",
+            "Problem Solving",
+            "Communication"
+        ],
+        "experience": "Sample experience: Working on application development and technology solutions.",
+        "linkedin": ""
+    },
+    {
+        "id": 5,
+        "name": "Sample Alumni 5",
+        "year": 2024,
+        "department": "ECE",
+        "company": "Bosch",
+        "role": "Electronics Engineer",
+        "skills": [
+            "Digital Electronics",
+            "MATLAB",
+            "Embedded Systems",
+            "Circuit Design"
+        ],
+        "experience": "Sample experience: Working on electronics systems and engineering projects.",
+        "linkedin": ""
+    }
+]
