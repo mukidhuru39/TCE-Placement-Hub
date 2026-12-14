@@ -25,7 +25,9 @@ document.addEventListener("DOMContentLoaded", function () {
             'button[type="submit"]'
         );
 
-        if (submitButton) submitButton.disabled = true;
+        if (submitButton) {
+            submitButton.disabled = true;
+        }
 
         if (message) {
             message.textContent = "Verifying credentials...";
@@ -58,8 +60,8 @@ document.addEventListener("DOMContentLoaded", function () {
                 result = JSON.parse(responseText);
             } catch {
                 throw new Error(
-                    "Server returned an invalid response. HTTP Status: " +
-                    response.status + ". Check Vercel deployment logs."
+                    "Invalid server response. HTTP Status: " +
+                    response.status
                 );
             }
 
